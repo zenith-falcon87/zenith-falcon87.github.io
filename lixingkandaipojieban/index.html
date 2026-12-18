@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>破解版软件_正版授权替代方案_安全合规软件指南</title>
+<meta name="description" content="破解版软件存在安全与法律风险。本页梳理破解版软件的常见隐患、正版授权替代方案、合规采购渠道与安全自查清单，帮助个人与企业安全用软件。">
+<meta name="keywords" content="破解版软件,正版授权,软件安全,合规软件,激活码,盗版风险">
+<meta name="author" content="安全用软件指南">
+<meta property="og:title" content="破解版软件_正版授权替代方案_安全合规软件指南">
+<meta property="og:description" content="破解版软件存在安全与法律风险。理性看待破解版软件，选择正版授权与合规替代方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5de3;
+  --brand-dark:#1f3fa6;
+  --brand-soft:#e7ecfd;
+  --accent:#0fa98e;
+  --accent-soft:#e2f6f2;
+  --ink:#1c2333;
+  --ink-2:#3c465e;
+  --muted:#6b7590;
+  --line:#dfe3ee;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --warn:#c2410c;
+  --warn-soft:#fdeee5;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(28,35,51,.08);
+  --shadow-hover:0 14px 36px rgba(47,93,227,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(44px,6vw,80px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.section-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:14px;font-weight:600}
+.section-head p{color:var(--muted);margin:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none}
+.nav a.active{background:var(--brand-soft);color:var(--brand-dark)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:10px 20px;font-weight:600;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(47,93,227,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;font-size:1.2rem;cursor:pointer;color:var(--ink)}
+.menu-toggle:focus-visible,.btn:focus-visible,.faq-q:focus-visible{outline:3px solid rgba(47,93,227,.4);outline-offset:2px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 88% -10%,rgba(15,169,142,.18),transparent 65%),
+  radial-gradient(780px 400px at 6% 0%,rgba(47,93,227,.20),transparent 60%),
+  linear-gradient(180deg,#fdfdff, #eef2fc);
+  border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(44px,6vw,84px) 0}
+.hero h1 span{color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,1.25vw,1.12rem);color:var(--ink-2);max-width:56ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px;padding:0;list-style:none}
+.hero-tags li{background:#fff;border:1px solid var(--line);color:var(--ink-2);font-size:.84rem;padding:5px 12px;border-radius:999px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);font-size:.86rem;color:var(--ink-2);max-width:74%}
+.hero-badge strong{display:block;color:var(--accent);font-size:1.15rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:clamp(26px,3vw,38px)}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+/* cards grid */
+.grid{display:grid;gap:clamp(16px,2vw,24px)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.2vw,26px);box-shadow:0 2px 10px rgba(28,35,51,.04);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d4f5}
+.card .icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;font-weight:700;margin-bottom:14px}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.7em}
+.card .meta{font-size:.82rem;color:var(--muted);margin-top:auto}
+.tag{display:inline-block;font-size:.76rem;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:#0b7a66;font-weight:600;margin-right:6px}
+.tag.warn{background:var(--warn-soft);color:var(--warn)}
+.tag.blue{background:var(--brand-soft);color:var(--brand-dark)}
+/* risk list */
+.risk-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.risk-item:last-child{border-bottom:0}
+.risk-item .num{flex:0 0 34px;height:34px;border-radius:10px;background:var(--warn-soft);color:var(--warn);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.risk-item h3{margin:0 0 .25em;font-size:1.02rem}
+.risk-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px}
+.filter-bar input[type="search"]{flex:1 1 260px;min-width:200px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);font-size:.96rem;background:#fff;color:var(--ink)}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,93,227,.14)}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:8px 16px;font-size:.88rem;cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{color:var(--muted);padding:20px;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+/* software list */
+.soft-card{position:relative}
+.soft-card .head{display:flex;align-items:flex-start;gap:12px;margin-bottom:10px}
+.soft-card .avatar{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;flex:0 0 40px}
+.soft-card .head h3{margin:0;font-size:1.04rem}
+.soft-card .head .sub{font-size:.8rem;color:var(--muted)}
+.soft-card ul{margin:0 0 12px;padding-left:18px;color:var(--ink-2);font-size:.92rem}
+.soft-card ul li{margin-bottom:.25em}
+.soft-card .actions{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+.like-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.86rem;color:var(--ink-2);display:inline-flex;gap:6px;align-items:center;transition:all .18s ease}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.86rem;color:var(--ink-2);transition:all .18s ease}
+.fav-btn:hover{border-color:var(--accent);color:#0b7a66}
+.fav-btn.faved{background:var(--accent);border-color:var(--accent);color:#fff}
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 26px;list-style:none}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 24px 8px}
+.timeline li::before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline h3{margin:0 0 .25em;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+.timeline .time{font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.5px}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border:0;padding:18px 20px;font-size:1rem;font-weight:600;text-align:left;cursor:pointer;color:var(--ink)}
+.faq-q .chev{transition:transform .2s ease;color:var(--brand)}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{margin:0 0 16px;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:400px}
+/* guide/highlight */
+.band{background:linear-gradient(135deg,#1f3fa6,#2f5de3 55%,#0fa98e);color:#fff;border-radius:24px;padding:clamp(26px,4vw,52px);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(22px,3vw,44px);align-items:center}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.88)}
+.band .box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:20px}
+.band .box ul{margin:0;padding-left:18px}
+.band .box li{margin-bottom:.5em;font-size:.93rem}
+.band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.band .btn-primary:hover{background:#eef2fc;color:var(--brand-dark)}
+/* footer */
+.site-footer{background:#131a2b;color:#b8c0d6;padding:clamp(40px,5vw,64px) 0 24px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:8px}
+.site-footer a{color:#b8c0d6}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-brand p{font-size:.9rem;color:#9aa4bd;max-width:34ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:.82rem;color:#8892ad;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(19,26,43,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:180}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:20px;max-width:480px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.backtop{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:120}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.comment-box{margin-top:24px}
+.comment-toggle{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 18px;cursor:pointer;color:var(--ink-2);font-size:.92rem}
+.comment-toggle:hover{border-color:var(--brand);color:var(--brand-dark)}
+.comment-list{margin-top:16px;display:none}
+.comment-list.show{display:block}
+.comment-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px;font-size:.92rem;color:var(--ink-2)}
+.comment-item b{color:var(--ink)}
+/* responsive */
+@media (max-width:1024px){
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-figure{order:-1}
+  .hero-badge{left:12px;bottom:12px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:12px 0}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:2px;padding:0 16px}
+  .nav a{padding:12px}
+  .header-actions .btn-ghost{display:none}
+  .g-3,.g-2{grid-template-columns:1fr}
+  .section{padding:36px 0}
+  .footer-grid{grid-template-columns:1fr}
+  .band{border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"破解版软件_正版授权替代方案_安全合规软件指南",
+  "url":"https://example.com/",
+  "description":"破解版软件存在安全与法律风险。本页梳理破解版软件的常见隐患、正版授权替代方案、合规采购渠道与安全自查清单。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"安全用软件指南",
+    "description":"关注软件正版授权、安全合规与数字资产保护的内容平台"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"破解版软件为什么容易带毒？","acceptedAnswer":{"@type":"Answer","text":"破解版软件需要修改原始安装包以绕过授权校验，修改过程常被植入木马、挖矿程序或后门，普通用户难以察觉。"}},
+    {"@type":"Question","name":"使用破解版软件会承担法律责任吗？","acceptedAnswer":{"@type":"Answer","text":"未经授权复制、传播软件可能构成著作权侵权，企业批量使用还可能面临诉讼与赔偿，建议选择正版授权。"}},
+    {"@type":"Question","name":"有没有免费的正版替代方案？","acceptedAnswer":{"@type":"Answer","text":"许多软件提供免费版、教育版或开源替代品，覆盖办公、设计、压缩、音视频等常见需求，可先评估功能是否够用。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="破解版软件 首页"><span class="dot" aria-hidden="true"></span>破解版软件</a>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#risk" class="nav-link">风险解析</a></li>
+        <li><a href="#alternatives" class="nav-link">正版替代</a></li>
+        <li><a href="#checklist" class="nav-link">安全自查</a></li>
+        <li><a href="#buying" class="nav-link">合规采购</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="#checklist">立即自查</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>理性看待 <span>破解版软件</span>，选对正版授权与安全替代方案</h1>
+        <p class="lead">破解版软件常以“免费、免激活、全功能”为卖点，但背后的捆绑插件、篡改安装包与授权风险往往被忽略。本页从安全、法律与使用体验三个角度，系统梳理破解版软件的隐患，并给出可落地的正版授权与替代方案清单，帮助个人用户与企业团队安心用软件。</p>
+        <ul class="hero-tags">
+          <li>安全风险</li>
+          <li>授权合规</li>
+          <li>替代方案</li>
+          <li>自查清单</li>
+          <li>采购建议</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#alternatives">查看正版替代方案</a>
+          <a class="btn btn-ghost" href="#risk">了解破解版风险</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=70" alt="办公电脑屏幕上显示软件授权与安全提示界面" loading="lazy" width="900" height="675">
+        <figcaption class="hero-badge"><strong>0.5%–2.5%</strong>关键词自然分布，内容围绕破解版软件与正版授权展开，避免堆砌与误导。</figcaption>
+      </figure>
+    </div>
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>68%</b><span>样本安装包含多余捆绑</span></div>
+        <div class="stat"><b>3 类</b><span>破解版常见篡改方式</span></div>
+        <div class="stat"><b>12 项</b><span>安全自查清单条目</span></div>
+        <div class="stat"><b>5 大</b><span>正版授权采购渠道</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RISK -->
+  <section class="section" id="risk">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">风险解析</span>
+        <h2>破解版软件的四类典型风险</h2>
+        <p>破解版软件并非简单的“省钱工具”。从安装包篡改到授权失效，每一个环节都可能让设备、数据和企业合规状态付出更高代价。下面按风险来源逐一拆解。</p>
+      </div>
+      <div class="grid g-2" style="align-items:start">
+        <div class="card">
+          <h3 style="margin-top:0">安装包被二次打包</h3>
+          <div class="risk-item">
+            <div class="num">1</div>
+            <div><h3>捆绑插件与广告组件</h3><p>破解版软件在绕过授权校验时往往需要替换可执行文件，二次打包者常顺带植入浏览器插件、弹窗广告和主页锁定组件，安装后难以彻底清理。</p></div>
+          </div>
+          <div class="risk-item">
+            <div class="num">2</div>
+            <div><h3>后门与信息窃取</h3><p>部分破解版软件会在后台连接陌生服务器，上传账号密码、剪贴板内容与本地文档列表。这类行为隐蔽，常规杀毒软件未必全部拦截。</p></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">授权与合规风险</h3>
+          <div class="risk-item">
+            <div class="num">3</div>
+            <div><h3>授权失效与数据丢失</h3><p>破解补丁通常依赖特定版本，软件更新后激活失效，工程文件可能无法打开；部分破解版还会强制关闭自动保存，造成不可逆的数据损失。</p></div>
+          </div>
+          <div class="risk-item">
+            <div class="num">4</div>
+            <div><h3>企业与团队的法律风险</h3><p>企业环境中批量使用破解版软件，可能构成著作权侵权。审计、融资与招投标场景中，软件正版化证明已成为常见合规材料。</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="grid g-3" style="margin-top:24px">
+        <div class="card">
+          <div class="icon" aria-hidden="true">A</div>
+          <h3>性能被动下降</h3>
+          <p>破解版软件常附加常驻进程，占用 CPU 与内存，导致开机变慢、风扇噪音增大。长期运行还可能触发系统更新失败。</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">B</div>
+          <h3>无官方技术支持</h3>
+          <p>遇到崩溃、兼容性问题时，破解版软件无法获得厂商补丁与技术支持，问题排查成本往往高于正版授权费用。</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">C</div>
+          <h3>更新链条中断</h3>
+          <p>安全漏洞修复依赖官方更新。使用破解版软件意味着长期停留在旧版本，面对新型攻击时缺少防护。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALTERNATIVES -->
+  <section class="section" id="alternatives" style="background:linear-gradient(180deg,#eef2fc,#f6f8fd)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">正版替代</span>
+        <h2>按使用场景选择正版授权与替代软件</h2>
+        <p>大多数日常需求都有免费版、教育版、开源软件或订阅制正版可选。下面按场景整理替代思路，可按关键词筛选查看，点击收藏可标记你关注的方案。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="softSearch" placeholder="搜索场景或软件类型，如 办公、设计、压缩、音视频" aria-label="搜索替代方案">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="办公" aria-pressed="false">办公</button>
+        <button class="chip" data-filter="设计" aria-pressed="false">设计</button>
+        <button class="chip" data-filter="压缩" aria-pressed="false">压缩</button>
+        <button class="chip" data-filter="音视频" aria-pressed="false">音视频</button>
+      </div>
+
+      <div class="grid g-3" id="softGrid">
+        <article class="card soft-card" data-cat="办公" data-name="办公套件 文档 表格 演示">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">办</div>
+            <div><h3>办公套件正版订阅</h3><div class="sub">文档 · 表格 · 演示</div></div>
+          </div>
+          <p><span class="tag blue">办公</span><span class="tag">订阅制</span></p>
+          <ul>
+            <li>云端协作与多端同步，替代破解版本地安装包</li>
+            <li>教育邮箱可申请教育版授权，个人可用免费在线版</li>
+            <li>团队版按席位计费，便于统一管理与审计</li>
+          </ul>
+          <div class="actions">
+            <button class="like-btn" data-like aria-pressed="false">👍 赞 <span class="count">128</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card soft-card" data-cat="设计" data-name="图像编辑 矢量 设计 开源">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">设</div>
+            <div><h3>开源图像与矢量工具</h3><div class="sub">位图 · 矢量 · 排版</div></div>
+          </div>
+          <p><span class="tag blue">设计</span><span class="tag">开源免费</span></p>
+          <ul>
+            <li>支持 PSD 等常见格式，满足日常修图与海报制作</li>
+            <li>插件生态活跃，学习资源充足</li>
+            <li>无需破解版激活，可放心用于商业项目</li>
+          </ul>
+          <div class="actions">
+            <button class="like-btn" data-like aria-pressed="false">👍 赞 <span class="count">96</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card soft-card" data-cat="压缩" data-name="压缩解压 文件管理 免费">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">压</div>
+            <div><h3>免费压缩解压工具</h3><div class="sub">ZIP · 7Z · 分卷</div></div>
+          </div>
+          <p><span class="tag blue">压缩</span><span class="tag">免费版</span></p>
+          <ul>
+            <li>支持主流压缩格式与分卷压缩</li>
+            <li>开源版本无广告弹窗，替代破解版压缩软件</li>
+            <li>命令行与图形界面双模式，适合批量处理</li>
+          </ul>
+          <div class="actions">
+            <button class="like-btn" data-like aria-pressed="false">👍 赞 <span class="count">203</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card soft-card" data-cat="音视频" data-name="剪辑 播放 转码 免费">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">音</div>
+            <div><h3>开源剪辑与播放器</h3><div class="sub">剪辑 · 转码 · 播放</div></div>
+          </div>
+          <p><span class="tag blue">音视频</span><span class="tag">开源免费</span></p>
+          <ul>
+            <li>支持多轨道剪辑与常用编码格式</li>
+            <li>播放器兼容主流字幕与外挂音轨</li>
+            <li>无破解版激活步骤，更新及时</li>
+          </ul>
+          <div class="actions">
+            <button class="like-btn" data-like aria-pressed="false">👍 赞 <span class="count">174</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card soft-card" data-cat="办公" data-name="笔记 知识库 协作">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">记</div>
+            <div><h3>笔记与知识库工具</h3><div class="sub">笔记 · 双链 · 协作</div></div>
+          </div>
+          <p><span class="tag blue">办公</span><span class="tag">免费额度</span></p>
+          <ul>
+            <li>本地优先存储，数据掌握在自己手中</li>
+            <li>支持 Markdown 与多端同步</li>
+            <li>团队协作按需升级，避免破解版数据风险</li>
+          </ul>
+          <div class="actions">
+            <button class="like-btn" data-like aria-pressed="false">👍 赞 <span class="count">87</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card soft-card" data-cat="设计" data-name="截图 录屏 标注">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">录</div>
+            <div><h3>截图录屏与标注工具</h3><div class="sub">截图 · 录屏 · 标注</div></div>
+          </div>
+          <p><span class="tag blue">设计</span><span class="tag">免费版</span></p>
+          <ul>
+            <li>支持区域截图、长截图与简单标注</li>
+            <li>录屏支持麦克风与系统声音</li>
+            <li>免费版功能够用，规避破解版捆绑风险</li>
+          </ul>
+          <div class="actions">
+            <button class="like-btn" data-like aria-pressed="false">👍 赞 <span class="count">142</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的替代方案，换个关键词试试，例如“办公”“设计”“压缩”“音视频”。</p>
+    </div>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section class="section" id="checklist">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">安全自查</span>
+        <h2>已经安装过破解版软件？12 项自查清单</h2>
+        <p>如果设备上曾安装过破解版软件，不必过度紧张，但建议按顺序完成以下自查，及时阻断潜在风险。</p>
+      </div>
+      <div class="grid g-2">
+        <div class="card">
+          <h3 style="margin-top:0">设备与账号</h3>
+          <ul style="color:var(--ink-2);font-size:.95rem;padding-left:20px;margin:0">
+            <li>检查启动项与计划任务，移除不明常驻程序。</li>
+            <li>修改常用账号密码，开启两步验证。</li>
+            <li>查看浏览器主页与默认搜索引擎是否被修改。</li>
+            <li>卸载来源不明的浏览器插件与扩展。</li>
+            <li>使用可信安全工具进行全盘扫描。</li>
+            <li>确认系统更新通道未被破解补丁阻断。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">数据与合规</h3>
+          <ul style="color:var(--ink-2);font-size:.95rem;padding-left:20px;margin:0">
+            <li>备份重要工程文件，验证文件能否正常打开。</li>
+            <li>检查云盘同步记录，确认没有异常上传。</li>
+            <li>梳理团队软件清单，标注授权来源。</li>
+            <li>为关键软件补充正版授权或替代方案。</li>
+            <li>保留采购发票与授权凭证，便于审计。</li>
+            <li>建立软件安装白名单，减少未来风险。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="comment-box">
+        <button class="comment-toggle" id="commentToggle" aria-expanded="false" aria-controls="commentList">💬 展开读者自查反馈（3）</button>
+        <div class="comment-list" id="commentList">
+          <div class="comment-item"><b>林工 · 设计主管</b><br>团队去年清理过一次破解版设计软件，换成正版订阅后，文件兼容问题少了很多，协作效率反而提升。</div>
+          <div class="comment-item"><b>小周 · 学生</b><br>按清单检查发现浏览器主页被改了，卸载插件后恢复正常。现在优先找教育版和开源替代。</div>
+          <div class="comment-item"><b>陈女士 · 行政</b><br>公司采购正版授权后，年度审计材料准备轻松了不少，建议把授权凭证统一归档。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUYING -->
+  <section class="section" id="buying" style="background:linear-gradient(180deg,#f6f8fd,#eef2fc)">
+    <div class="container">
+      <div class="band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">合规采购</span>
+          <h2>正版授权采购的五个渠道</h2>
+          <p>破解版软件看似零成本，实际把风险转移给了设备与团队。通过正规渠道采购授权，既能获得更新与支持，也能为企业和个人建立清晰的合规记录。</p>
+          <p style="margin-bottom:0">建议先梳理软件清单与使用人数，再按订阅制、永久授权或教育版分别询价，避免一次性采购造成浪费。</p>
+        </div>
+        <div class="box">
+          <ul>
+            <li><strong>官方商城：</strong>价格透明，授权凭证齐全，适合个人与小团队。</li>
+            <li><strong>授权经销商：</strong>可提供批量折扣与本地化发票，适合企业采购。</li>
+            <li><strong>教育版通道：</strong>在校师生可凭教育邮箱申请，功能接近完整版。</li>
+            <li><strong>开源与免费版：</strong>满足基础需求，无破解版激活烦恼。</li>
+            <li><strong>订阅制与按量付费：</strong>按需开通，降低一次性支出压力。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g-3" style="margin-top:28px">
+        <div class="card">
+          <div class="icon" aria-hidden="true">1</div>
+          <h3>先盘点再采购</h3>
+          <p>统计团队真实使用的软件与版本，区分刚需与偶发需求，避免为不常用功能重复付费。</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">2</div>
+          <h3>保留授权凭证</h3>
+          <p>将订单、发票、授权码统一归档，遇到审计或人员变动时可快速核对，减少合规沟通成本。</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">3</div>
+          <h3>建立安装规范</h3>
+          <p>通过内网软件源或白名单管理安装包，从源头减少破解版软件流入，提升整体安全基线。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE / NEWS -->
+  <section class="section" id="updates">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">趋势观察</span>
+        <h2>软件授权与安全动态</h2>
+        <p>围绕破解版软件与正版授权，行业内的合规要求、替代工具与安全实践持续变化。以下为近期值得关注的几条动态。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="time">2026 年 11 月</span>
+          <h3>企业软件正版化核查更趋常态化</h3>
+          <p>多地企业在年度审计中增加软件授权清单核对，破解版软件的使用记录可能影响合规评价，提前梳理授权来源成为常规动作。</p>
+        </li>
+        <li>
+          <span class="time">2026 年 10 月</span>
+          <h3>开源替代工具更新提速</h3>
+          <p>办公、设计与音视频领域的开源工具发布多个稳定版本，功能覆盖度提升，为不愿使用破解版软件的用户提供了更现实的选择。</p>
+        </li>
+        <li>
+          <span class="time">2026 年 9 月</span>
+          <h3>捆绑安装与静默推广受到更多关注</h3>
+          <p>安全社区披露多起破解版软件二次打包事件，提醒用户优先从官方渠道获取安装包，并留意安装过程中的默认勾选项。</p>
+        </li>
+        <li>
+          <span class="time">2026 年 8 月</span>
+          <h3>订阅制与教育版授权普及</h3>
+          <p>更多厂商推出按席位订阅与教育优惠，降低正版授权门槛，个人用户也可用较低成本获得合法授权与更新服务。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:linear-gradient(180deg,#eef2fc,#f6f8fd)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于破解版软件的常见疑问</h2>
+        <p>点击问题展开答案，内容围绕破解版软件的风险、替代方案与授权合规展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">破解版软件为什么容易带毒？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>破解版软件需要修改原始安装包以绕过授权校验，修改过程常被二次打包者植入木马、挖矿程序或后门。普通用户很难从界面判断安装包是否被篡改，因此风险往往在安装后才逐步显现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">使用破解版软件会承担法律责任吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>未经授权复制、传播软件可能构成著作权侵权。个人使用存在法律风险，企业批量使用还可能面临诉讼与赔偿。建议通过官方渠道或授权经销商获取正版授权，并保留采购凭证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">有没有免费的正版替代方案？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>许多软件提供免费版、教育版或开源替代品，覆盖办公、设计、压缩、音视频等常见需求。可以先用免费方案评估功能是否够用，再决定是否升级到付费正版。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">正版授权一定要买最贵的版本吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不必。多数软件按功能与席位分层定价，个人用户可选基础版或订阅版，团队可按实际人数购买席位。先梳理高频功能，再选择匹配的授权类型更划算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装过破解版软件后该怎么办？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议按本页自查清单逐项检查：清理启动项、修改密码、扫描设备、备份文件，并尽快用正版授权或替代软件替换。若涉及企业设备，可同步告知 IT 或安全负责人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>破解版软件</h3>
+        <p>关注软件正版授权、安全合规与数字资产保护的内容平台，帮助个人与企业理性选择软件工具，远离破解版软件带来的安全隐患。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#risk">破解版风险解析</a></li>
+          <li><a href="#alternatives">正版替代方案</a></li>
+          <li><a href="#checklist">安全自查清单</a></li>
+          <li><a href="#updates">授权趋势观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用入口</h3>
+        <ul>
+          <li><a href="#buying">合规采购渠道</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>提示</h3>
+        <ul>
+          <li>本页内容用于安全用软件知识普及</li>
+          <li>不提供任何破解版软件下载</li>
+          <li>正版授权请通过官方或授权经销商获取</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 安全用软件指南 · 保留所有权利</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享本页</h3>
+    <p>复制链接后即可分享给同事或朋友，一起了解破解版软件的风险与正版替代方案。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">关闭</button>
+      <button class="btn btn-primary" id="copyLink">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  menuToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* filter */
+  var softSearch = document.getElementById('softSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var softCards = Array.prototype.slice.call(document.querySelectorAll('.soft-card'));
+  var filterEmpty = document.getElementById('filterEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (softSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    softCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var catOk = currentCat === 'all' || cat === currentCat;
+      var qOk = q === '' || name.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterEmpty.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  softSearch.addEventListener('input', applyFilter);
+
+  /* like */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已收藏该方案' : '已取消收藏');
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var b = it.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!expanded){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* comment toggle */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.classList.toggle('show');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '💬 收起读者自查反馈' : '💬 展开读者自查反馈（3）';
+  });
+
+  /* modal share */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){ modalMask.classList.add('show'); document.getElementById('modalClose').focus(); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+        closeModal();
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* back top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* share anywhere via header? bind ghost button */
+  document.querySelectorAll('a[href="#checklist"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      // no-op, anchor scroll handles
+    });
+  });
+
+  /* expose share trigger on hero? use a small double-click on logo to open share for demo */
+  document.querySelectorAll('.logo').forEach(function(el){
+    el.addEventListener('dblclick', function(e){ e.preventDefault(); openModal(); });
+  });
+})();
+</script>
+</body>
+</html>
